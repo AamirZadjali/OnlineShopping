@@ -1,0 +1,34 @@
+{
+  "project_info": {
+    "project_number": "425705383018",
+    "project_id": "onlineshopping-32458",
+    "storage_bucket": "onlineshopping-32458.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:425705383018:android:ea076bbe1267eb9679d613",
+        "android_client_info": {
+          "package_name": "com.onlineshopping"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "425705383018-t3f5tdvvaqktmtb1v2k7mtv0bh7i3a2b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNwFCEXosoqDGktbplIEVi6INvm0UJ0m4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
